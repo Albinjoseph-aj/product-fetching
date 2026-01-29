@@ -1,0 +1,29 @@
+import React from 'react'
+import Container from 'react-bootstrap/Container';
+import Nav from 'react-bootstrap/Nav';
+import Navbar from 'react-bootstrap/Navbar';
+import NavDropdown from 'react-bootstrap/NavDropdown';
+import { FaOpencart } from "react-icons/fa";
+
+function Header() {
+  return (
+    <div>
+      <Navbar expand="lg" className="bg-body-tertiary">
+      <Container>
+        
+        <Navbar.Brand href="#home"><FaOpencart className='fs-2' />ShOpway</Navbar.Brand>
+        <Navbar.Toggle aria-controls="basic-navbar-nav" />
+        <Navbar.Collapse id="basic-navbar-nav">
+          <Nav className="mx-auto">
+            <Nav.Link href="/">Home</Nav.Link>
+            <Nav.Link href="/products">All Products</Nav.Link>
+           
+          </Nav>
+        </Navbar.Collapse>
+      </Container>
+    </Navbar>
+    </div>
+  )
+}
+
+export default Header
